@@ -25,6 +25,17 @@ Determine grouping strategy, generate conventional commit messages. Never includ
 
 `git add <files-affected> && git commit -m "<message>"`
 
+## Pre-commit gate
+Pre-commit hook present (`git config core.hooksPath` dir or `.git/hooks/pre-commit`) → gate runs once, over ALL changes:
+1. `git add -A && git hook run pre-commit` — RED → fix, re-run until GREEN. Commits wait.
+2. `git reset` (worktree keeps formatter fixes), then commit per strategy with `git commit --no-verify`.
+
+## Cleanup
+After last commit, leave one worktree and one branch (the current):
+- `git worktree remove <path>` for each extra worktree, no `--force`.
+- `git branch -d <branch>` for each other branch, never `-D`.
+- Refuses (dirty worktree, unmerged branch) → keep it, list it to user.
+
 ## Rules
 - Imperative present tense ("add" not "added")
 - `!` for breaking changes: `feat(api)!: change user response`
