@@ -34,6 +34,7 @@ npx skills@latest add acbcdev/skills
 |-------|--------------|
 | **unslop** | Audits AI-looking UI, sets product direction, and runs 9 redline passes (+ URL snapshot & story video). Adapted from [heydamir/unslop](https://github.com/heydamir/unslop) (CC BY 4.0). |
 | **unslop-anything** | Audits, fixes, or restyles AI-looking UI/UX across mobile and web apps with deterministic detection, wiring checks, and presets (`review`, `treat`, `style`, `scan`, `chart`, `follow-up`). Adapted from [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) (MIT). |
+| **prototype** | Builds 3–5 genuinely different versions of a UI piece, every state included, behind a live picker (`←/→` variants, `↑/↓` states). Opens it, then promotes the winner. Adapted from [emilkowalski/skills](https://github.com/emilkowalski/skills/tree/main/skills/prototype) (MIT). |
 
 ## Usage
 
@@ -53,8 +54,9 @@ npx skills@latest add acbcdev/skills
 # UI
 /unslop src/app/dashboard/page.tsx  # audit slop, set direction, run 9 redline passes
 /unslop-anything review src/        # diagnose mobile/web UX + UI tells with scores
+/prototype share menu x4            # 4 directions + states behind a picker
 ```
 
 ## License
 
-MIT, except `skills/ui/unslop/`, which is adapted from [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky ([@heydamir](https://x.com/heydamir) · [heydamir.design/unslop](https://heydamir.design/unslop)) and licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). `skills/ui/unslop-anything/` is adapted from [unslop-anything](https://github.com/erkamyaman/unslop-anything) by Erkam Yaman (MIT). `skills/code/tla/` is adapted from [tla-ts](https://github.com/aidenybai/tla-ts) by Aiden Bai ([@aidenybai](https://github.com/aidenybai)) under its [MIT + upstream terms](skills/code/tla/LICENSE).
+MIT, except `skills/ui/unslop/`, which is adapted from [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky ([@heydamir](https://x.com/heydamir) · [heydamir.design/unslop](https://heydamir.design/unslop)) and licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). `skills/ui/unslop-anything/` is adapted from [unslop-anything](https://github.com/erkamyaman/unslop-anything) by Erkam Yaman (MIT). `skills/code/tla/` is adapted from [tla-ts](https://github.com/aidenybai/tla-ts) by Aiden Bai ([@aidenybai](https://github.com/aidenybai)) under its [MIT + upstream terms](skills/code/tla/LICENSE). `skills/ui/prototype/` is adapted from [prototype](https://github.com/emilkowalski/skills/tree/main/skills/prototype) by Emil Kowalski ([MIT](skills/ui/prototype/LICENSE)).

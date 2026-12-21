@@ -11,6 +11,7 @@
     "./skills/code/critique/SKILL.md",
     "./skills/code/tla/SKILL.md",
     "./skills/ui/unslop/SKILL.md",
-    "./skills/ui/unslop-anything/SKILL.md"
+    "./skills/ui/unslop-anything/SKILL.md",
+    "./skills/ui/prototype/SKILL.md"
   ]
 }
