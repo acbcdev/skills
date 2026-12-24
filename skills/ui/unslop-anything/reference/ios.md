@@ -36,7 +36,7 @@ The question for every screen: would someone who has used an iPhone for ten year
 ## Checking it
 
 - Run on the Simulator: `xcrun simctl io booted screenshot <file>.png`. With several booted, use the device UDID from `xcrun simctl list devices booted`.
-- Dark mode: `xcrun simctl ui booted appearance dark`.
-- Largest text: `xcrun simctl ui booted content_size accessibility-extra-extra-extra-large`. Reset with `large` afterward.
+- Dark mode: read the old value with `xcrun simctl ui booted appearance`, then `xcrun simctl ui booted appearance dark`. Restore it afterward.
+- Largest text: read the old value with `xcrun simctl ui booted content_size`, then `xcrun simctl ui booted content_size accessibility-extra-extra-extra-large`. Restore it afterward.
 - Check one small iPhone (SE size) and, if iPad is a target, one iPad in Split View.
 - The Simulator is fine for layout. Gestures, haptics, and performance need a device. Say which you used.

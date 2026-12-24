@@ -34,7 +34,8 @@ The question for every screen: would a long-time Android user trust this, or tri
 ## Checking it
 
 - Screenshot from an emulator or device: `adb exec-out screencap -p > <file>.png`. With several attached, add `-s <serial>`.
-- Dark theme: `adb shell cmd uimode night yes`.
-- Large text: `adb shell settings put system font_scale 2.0`. Read the old value first with `adb shell settings get system font_scale` and restore it afterward.
+- Prefer an emulator. On a physical device, ask before changing the settings below.
+- Dark theme: read the old value with `adb shell cmd uimode night`, then `adb shell cmd uimode night yes`. Restore it afterward.
+- Large text: `adb shell settings put system font_scale 2.0`. Read the old value first with `adb shell settings get system font_scale` and restore it afterward (`null` means unset: `adb shell settings delete system font_scale`).
 - Check a small phone, and a tablet or foldable if the app supports them.
 - Emulators are fine for layout. Gestures, refresh rate, and performance need hardware. Say which you used.
